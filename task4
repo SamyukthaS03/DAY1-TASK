@@ -1,0 +1,14 @@
+A = int(input("Enter age: "))
+price = 200
+
+if A < 5:
+    cost = 0
+elif 5 <= A <= 12:
+    cost = price * 0.5
+elif 13 <= A <= 59:
+    cost = price
+else:
+    cost = price * 0.7
+
+print("Final ticket cost:", int(cost))
+

@@ -1,0 +1,6 @@
+N = int(input())
+
+if 100000 <= N <= 999999 and N % 7 == 0:
+    print("VALID")
+else:
+    print("INVALID")

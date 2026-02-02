@@ -1,0 +1,14 @@
+N = int(input())
+num = N
+sum_digits = 0
+count = 0
+
+while num > 0:
+    sum_digits += num % 10
+    num //= 10
+    count += 1
+
+if count == 4 and sum_digits > 15:
+    print("ACCESS GRANTED")
+else:
+    print("ACCESS DENIED")

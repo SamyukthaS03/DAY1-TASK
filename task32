@@ -1,0 +1,10 @@
+lateMinutes = int(input())
+
+if lateMinutes <= 10:
+    penalty = 0
+elif lateMinutes <= 30:
+    penalty = 50
+else:
+    penalty = 100
+
+print(penalty)

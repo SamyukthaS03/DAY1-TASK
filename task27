@@ -1,0 +1,9 @@
+B, D = map(int, input().split())
+
+hours = 0
+
+while B >= 20:
+    B -= D
+    hours += 1
+
+print(hours)

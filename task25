@@ -1,0 +1,10 @@
+D = int(input())
+
+if D <= 5:
+    fine = D * 2
+elif D <= 10:
+    fine = 5 * 2 + (D - 5) * 3
+else:
+    fine = 5 * 2 + 5 * 3 + (D - 10) * 5
+
+print(fine)

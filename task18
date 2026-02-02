@@ -1,0 +1,13 @@
+N = int(input())
+num = N
+has_zero = False
+
+while num > 0:
+    digit = num % 10
+    if digit == 0:
+        has_zero = True
+    num //= 10
+if has_zero and N % 10 == 5:
+    print("OPEN")
+else:
+    print("LOCKED")

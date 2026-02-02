@@ -1,0 +1,6 @@
+N = int(input())
+
+completed_overs = N // 6
+remaining_balls = N % 6
+
+print(completed_overs, remaining_balls)

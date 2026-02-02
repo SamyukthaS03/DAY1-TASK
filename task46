@@ -1,0 +1,13 @@
+correct = int(input())
+attempts = list(map(int, input().split()))
+
+granted = False
+for pin in attempts:
+    if pin == correct:
+        granted = True
+        break
+
+if granted:
+    print("ACCESS GRANTED")
+else:
+    print("CARD BLOCKED")

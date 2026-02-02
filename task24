@@ -1,0 +1,7 @@
+H, M, X = map(int, input().split())
+
+total = H * 60 + M + X
+H = (total // 60) % 24
+M = total % 60
+
+print(H, M)

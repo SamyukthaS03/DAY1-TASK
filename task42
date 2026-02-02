@@ -1,0 +1,7 @@
+W, P = map(float, input().split())
+
+bill = W * P
+if W > 10:
+    bill *= 0.95
+
+print(bill)

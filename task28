@@ -1,0 +1,8 @@
+A = int(input())
+
+if A < 75:
+    fine = (75 - A) * 10
+else:
+    fine = 0
+
+print(fine)

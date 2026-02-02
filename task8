@@ -1,0 +1,10 @@
+N = int(input())
+
+min_time = int(input())  # first runner time
+
+for i in range(N - 1):
+    time = int(input())
+    if time < min_time:
+        min_time = time
+
+print(min_time)

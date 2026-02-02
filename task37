@@ -1,0 +1,12 @@
+N = int(input())
+num = N
+last_digit = num % 10
+
+first_digit = num
+while first_digit >= 10:
+    first_digit //= 10
+
+if first_digit != 0 and last_digit % 2 == 0:
+    print("VALID")
+else:
+    print("INVALID")

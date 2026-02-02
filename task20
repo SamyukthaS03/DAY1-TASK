@@ -1,0 +1,15 @@
+N = int(input())
+present = [False] * 10
+
+num = N
+while num > 0:
+    d = num % 10
+    present[d] = True
+    num //= 10
+
+i = 0
+while i < 10:
+    if not present[i]:
+        print(i)
+        break
+    i += 1

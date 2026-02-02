@@ -1,0 +1,6 @@
+A = int(input())
+
+if A >= 3000 and A % 10 == 0:
+    print("YES")
+else:
+    print("NO")

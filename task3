@@ -1,0 +1,12 @@
+n = input()
+
+digit_sum = 0
+for d in n:
+    digit_sum += int(d)
+
+last_digit = int(n[-1])
+
+if digit_sum % 3 == 0 and last_digit % 2 == 0:
+    print("VALID")
+else:
+    print("INVALID")

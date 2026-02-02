@@ -1,0 +1,16 @@
+N = int(input())
+num = N
+count = 0
+has_seven = False
+
+while num > 0:
+    digit = num % 10
+    if digit == 7:
+        has_seven = True
+    num //= 10
+    count += 1
+
+if count >= 6 and has_seven:
+    print("STRONG")
+else:
+    print("WEAK")

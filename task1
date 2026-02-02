@@ -1,0 +1,18 @@
+n = input()
+
+l = len(n)
+mid = l // 2
+
+s1 = 0
+s2 = 0
+
+for i in range(mid):
+    s1 += int(n[i])
+
+for i in range(mid, l):
+    s2 += int(n[i])
+
+if s1 == s2:
+    print("BALANCED")
+else:
+    print("NOT BALANCED")

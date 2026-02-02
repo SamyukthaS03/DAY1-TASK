@@ -1,0 +1,13 @@
+N = int(input())
+even = 0
+odd = 0
+
+while N > 0:
+    digit = N % 10
+    if digit % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+    N //= 10
+
+print(even, odd)

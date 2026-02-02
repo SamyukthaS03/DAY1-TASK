@@ -1,0 +1,7 @@
+N, K = map(int, input().split())
+
+steps = N // K
+if N % K != 0:
+    steps += 1
+
+print(steps)

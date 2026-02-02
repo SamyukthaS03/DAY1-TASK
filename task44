@@ -1,0 +1,10 @@
+D = int(input())
+
+if D <= 5:
+    fare = D * 10
+elif D <= 15:
+    fare = 5 * 10 + (D - 5) * 8
+else:
+    fare = 5 * 10 + 10 * 8 + (D - 15) * 6
+
+print(fare)

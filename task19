@@ -1,0 +1,23 @@
+N = int(input())
+
+rev = 0
+num = N
+while num > 0:
+    rev = rev * 10 + num % 10
+    num //= 10
+
+if rev < 2:
+    print("NOT PRIME")
+else:
+    is_prime = True
+    i = 2
+    while i * i <= rev:
+        if rev % i == 0:
+            is_prime = False
+            break
+        i += 1
+
+    if is_prime:
+        print("PRIME")
+    else:
+        print("NOT PRIME")

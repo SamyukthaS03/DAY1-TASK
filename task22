@@ -1,0 +1,6 @@
+L, W, H = map(int, input().split())
+
+if L > 0 and W > 0 and H > 0 and L + W + H <= 150:
+    print("ACCEPTED")
+else:
+    print("REJECTED")

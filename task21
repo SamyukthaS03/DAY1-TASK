@@ -1,0 +1,11 @@
+L, P = map(float, input().split())
+
+bill = int(L * P)
+last = bill % 10
+
+if last <= 4:
+    bill = bill - last
+else:
+    bill = bill + (10 - last)
+
+print(bill)
